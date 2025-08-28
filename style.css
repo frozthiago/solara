@@ -1,0 +1,319 @@
+@import url('https://fonts.googleapis.com/css2?family=Herr+Von+Muellerhoff&family=Rancho&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    min-height: 100vh;
+    background: #000000;
+    color: #ffffff;
+    overflow-x: hidden;
+}
+
+.hero-section {
+    height: 100vh;
+    background: linear-gradient(135deg, #000000 0%, #1a1a1a 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle at 50% 50%, rgba(255, 204, 0, 0.1) 0%, transparent 50%);
+}
+
+.hero-content {
+    text-align: center;
+    z-index: 2;
+    max-width: 800px;
+    padding: 0 20px;
+}
+
+/* Foto */
+.photo-container {
+    width: 300px;
+    height: 400px;
+    margin: 0 auto 40px auto;
+    border: 3px solid #FFCC00;
+    border-radius: 15px;
+    overflow: hidden;
+    position: relative;
+    box-shadow: 0 20px 40px rgba(255, 204, 0, 0.2);
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.photo-placeholder {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 204, 0, 0.1);
+}
+
+.photo-placeholder img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.photo-placeholder img:hover {
+    transform: scale(1.05);
+}
+
+.upload-instruction {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #FFCC00;
+    text-align: center;
+    font-size: 0.9rem;
+    opacity: 0.8;
+}
+
+.photo-container:hover .upload-instruction {
+    opacity: 0;
+}
+
+/* Título */
+.main-title {
+    font-size: 4rem;
+    font-weight: 300;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+
+    /* Gradiente "de sol" só no SOL */
+    background: linear-gradient(45deg, #FFD700, #FFA500, #FF8C00);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.main-title {
+    font-family: "Rancho", cursive;
+    font-size: 4rem;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    display: inline-block;
+}
+
+/* SOL = destaque */
+.main-title .sol {
+    background: linear-gradient(45deg, #FFD700, #ffb730, #FF8C00); /* dourado */
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-weight: 480;   /* mais grosso */
+    font-size: 1em;   /* ligeiramente maior que o padrão */
+}
+
+/* ARA = secundário */
+.main-title .ara {
+    background: linear-gradient(45deg, #ffe02f, #fac86a); /* cinza claro discreto */
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-weight: 300;   /* bem mais leve */
+    opacity: 1;       /* um pouco menos intenso */
+}
+
+.amor{
+    color: brown;
+    font-weight: 600;
+}
+
+/* Subtítulo */
+.subtitle {
+    font-family: "Rancho", cursive;
+    font-size: 2rem;
+    font-weight: 300;
+    color: #cccccc;
+    margin-bottom: 40px;
+    letter-spacing: 1px;
+}
+
+/* Indicador Scroll */
+.scroll-indicator {
+    position: absolute;
+    bottom: 40px;
+    left: 50%;
+    transform: translateX(-50%);
+    animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% { transform: translateY(0) translateX(-50%); }
+    40% { transform: translateY(-20px) translateX(-50%); }
+    60% { transform: translateY(-10px) translateX(-50%); }
+}
+
+/* Conteúdo */
+.content-section {
+    padding: 100px 20px;
+    background: #0a0a0a;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.section-title {
+    font-size: 2.5rem;
+    font-weight: 300;
+    text-align: center;
+    margin-bottom: 60px;
+    color: #FFCC00;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.qualities-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 40px;
+    margin-bottom: 80px;
+}
+
+.quality-card {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 40px;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 204, 0, 0.1);
+    transition: all 0.3s ease;
+    text-align: center;
+}
+
+.quality-card:hover {
+    transform: translateY(-10px);
+    border-color: rgba(255, 204, 0, 0.3);
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.quality-icon {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    color: #FFCC00;
+}
+
+.quality-title {
+    font-size: 1.5rem;
+    font-weight: 500;
+    margin-bottom: 15px;
+    color: #ffffff;
+}
+
+.quality-description {
+    color: #cccccc;
+    line-height: 1.6;
+    font-weight: 300;
+}
+
+/* Mensagem */
+.message-section {
+    background: #1a1a1a;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.message-content {
+    font-family: "Rancho", cursive;
+    max-width: 800px;
+    margin: 0 auto;
+    font-size: 1.7rem;
+    line-height: 1.8;
+    color: #e0e0e0;
+    text-align: justify;
+}
+
+.message-content p {
+    margin-bottom: 30px;
+}
+
+.highlight {
+    color: #FFCC00;
+    font-weight: 500;
+}
+
+/* Rodapé */
+.footer {
+    background: #000000;
+    padding: 60px 20px;
+    text-align: center;
+    border-top: 1px solid rgba(255, 204, 0, 0.1);
+}
+
+.signature {
+    font-size: 2rem;
+    font-weight: 300;
+    margin-bottom: 20px;
+    color: #FFCC00;
+}
+
+.heart {
+    color: #FFCC00;
+    animation: pulse 2s infinite;
+    display: inline-block;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+    100% { transform: scale(1); }
+}
+
+.final-message {
+    color: #888888;
+    font-size: 0.9rem;
+    margin-top: 30px;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .main-title {
+        font-size: 2.5rem;
+    }
+    .photo-container {
+        width: 250px;
+        height: 350px;
+    }
+    .section-title {
+        font-size: 2rem;
+    }
+    .qualities-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    .quality-card {
+        padding: 30px 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .main-title {
+        font-size: 2rem;
+    }
+    .photo-container {
+        width: 200px;
+        height: 300px;
+    }
+    .subtitle {
+        font-size: 1rem;
+    }
+}
